@@ -1,0 +1,43 @@
+{
+  "teams": [
+    {"name": "Qatar", "code": "QAT", "flag": "🇶🇦", "group": "A"},
+    {"name": "Ecuador", "code": "ECU", "flag": "🇪🇨", "group": "A"},
+    {"name": "Senegal", "code": "SEN", "flag": "🇸🇳", "group": "A"},
+    {"name": "Netherlands", "code": "NED", "flag": "🇳🇱", "group": "A"},
+    
+    {"name": "England", "code": "ENG", "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "group": "B"},
+    {"name": "Iran", "code": "IRN", "flag": "🇮🇷", "group": "B"},
+    {"name": "USA", "code": "USA", "flag": "🇺🇸", "group": "B"},
+    {"name": "Wales", "code": "WAL", "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿", "group": "B"},
+    
+    {"name": "Argentina", "code": "ARG", "flag": "🇦🇷", "group": "C"},
+    {"name": "Saudi Arabia", "code": "KSA", "flag": "🇸🇦", "group": "C"},
+    {"name": "Mexico", "code": "MEX", "flag": "🇲🇽", "group": "C"},
+    {"name": "Poland", "code": "POL", "flag": "🇵🇱", "group": "C"},
+    
+    {"name": "France", "code": "FRA", "flag": "🇫🇷", "group": "D"},
+    {"name": "Australia", "code": "AUS", "flag": "🇦🇺", "group": "D"},
+    {"name": "Denmark", "code": "DEN", "flag": "🇩🇰", "group": "D"},
+    {"name": "Tunisia", "code": "TUN", "flag": "🇹🇳", "group": "D"},
+    
+    {"name": "Spain", "code": "ESP", "flag": "🇪🇸", "group": "E"},
+    {"name": "Costa Rica", "code": "CRC", "flag": "🇨🇷", "group": "E"},
+    {"name": "Germany", "code": "GER", "flag": "🇩🇪", "group": "E"},
+    {"name": "Japan", "code": "JPN", "flag": "🇯🇵", "group": "E"},
+    
+    {"name": "Belgium", "code": "BEL", "flag": "🇧🇪", "group": "F"},
+    {"name": "Canada", "code": "CAN", "flag": "🇨🇦", "group": "F"},
+    {"name": "Morocco", "code": "MAR", "flag": "🇲🇦", "group": "F"},
+    {"name": "Croatia", "code": "CRO", "flag": "🇭🇷", "group": "F"},
+    
+    {"name": "Brazil", "code": "BRA", "flag": "🇧🇷", "group": "G"},
+    {"name": "Serbia", "code": "SRB", "flag": "🇷🇸", "group": "G"},
+    {"name": "Switzerland", "code": "SUI", "flag": "🇨🇭", "group": "G"},
+    {"name": "Cameroon", "code": "CMR", "flag": "🇨🇲", "group": "G"},
+    
+    {"name": "Portugal", "code": "POR", "flag": "🇵🇹", "group": "H"},
+    {"name": "Ghana", "code": "GHA", "flag": "🇬🇭", "group": "H"},
+    {"name": "Uruguay", "code": "URU", "flag": "🇺🇾", "group": "H"},
+    {"name": "South Korea", "code": "KOR", "flag": "🇰🇷", "group": "H"}
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "matches": [
+    {
+      "team1_name": "Qatar", "team1_code": "QAT", "team1_flag": "🇶🇦",
+      "team2_name": "Ecuador", "team2_code": "ECU", "team2_flag": "🇪🇨",
+      "team1_score": 0, "team2_score": 2, "group": "A", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Senegal", "team1_code": "SEN", "team1_flag": "🇸🇳",
+      "team2_name": "Netherlands", "team2_code": "NED", "team2_flag": "🇳🇱",
+      "team1_score": 0, "team2_score": 2, "group": "A", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Qatar", "team1_code": "QAT", "team1_flag": "🇶🇦",
+      "team2_name": "Senegal", "team2_code": "SEN", "team2_flag": "🇸🇳",
+      "team1_score": 1, "team2_score": 3, "group": "A", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Netherlands", "team1_code": "NED", "team1_flag": "🇳🇱",
+      "team2_name": "Ecuador", "team2_code": "ECU", "team2_flag": "🇪🇨",
+      "team1_score": 1, "team2_score": 1, "group": "A", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Ecuador", "team1_code": "ECU", "team1_flag": "🇪🇨",
+      "team2_name": "Senegal", "team2_code": "SEN", "team2_flag": "🇸🇳",
+      "team1_score": 1, "team2_score": 2, "group": "A", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Netherlands", "team1_code": "NED", "team1_flag": "🇳🇱",
+      "team2_name": "Qatar", "team2_code": "QAT", "team2_flag": "🇶🇦",
+      "team1_score": 2, "team2_score": 0, "group": "A", "stage": "Group Stage", "completed": true
+    },
+    
+    {
+      "team1_name": "England", "team1_code": "ENG", "team1_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "team2_name": "Iran", "team2_code": "IRN", "team2_flag": "🇮🇷",
+      "team1_score": 6, "team2_score": 2, "group": "B", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "USA", "team1_code": "USA", "team1_flag": "🇺🇸",
+      "team2_name": "Wales", "team2_code": "WAL", "team2_flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+      "team1_score": 1, "team2_score": 1, "group": "B", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Wales", "team1_code": "WAL", "team1_flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+      "team2_name": "Iran", "team2_code": "IRN", "team2_flag": "🇮🇷",
+      "team1_score": 0, "team2_score": 2, "group": "B", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "England", "team1_code": "ENG", "team1_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "team2_name": "USA", "team2_code": "USA", "team2_flag": "🇺🇸",
+      "team1_score": 0, "team2_score": 0, "group": "B", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Wales", "team1_code": "WAL", "team1_flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+      "team2_name": "England", "team2_code": "ENG", "team2_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "team1_score": 0, "team2_score": 3, "group": "B", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Iran", "team1_code": "IRN", "team1_flag": "🇮🇷",
+      "team2_name": "USA", "team2_code": "USA", "team2_flag": "🇺🇸",
+      "team1_score": 0, "team2_score": 1, "group": "B", "stage": "Group Stage", "completed": true
+    },
+    
+    {
+      "team1_name": "Argentina", "team1_code": "ARG", "team1_flag": "🇦🇷",
+      "team2_name": "Saudi Arabia", "team2_code": "KSA", "team2_flag": "🇸🇦",
+      "team1_score": 1, "team2_score": 2, "group": "C", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Mexico", "team1_code": "MEX", "team1_flag": "🇲🇽",
+      "team2_name": "Poland", "team2_code": "POL", "team2_flag": "🇵🇱",
+      "team1_score": 0, "team2_score": 0, "group": "C", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Poland", "team1_code": "POL", "team1_flag": "🇵🇱",
+      "team2_name": "Saudi Arabia", "team2_code": "KSA", "team2_flag": "🇸🇦",
+      "team1_score": 2, "team2_score": 0, "group": "C", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Argentina", "team1_code": "ARG", "team1_flag": "🇦🇷",
+      "team2_name": "Mexico", "team2_code": "MEX", "team2_flag": "🇲🇽",
+      "team1_score": 2, "team2_score": 0, "group": "C", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Saudi Arabia", "team1_code": "KSA", "team1_flag": "🇸🇦",
+      "team2_name": "Mexico", "team2_code": "MEX", "team2_flag": "🇲🇽",
+      "team1_score": 1, "team2_score": 2, "group": "C", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Poland", "team1_code": "POL", "team1_flag": "🇵🇱",
+      "team2_name": "Argentina", "team2_code": "ARG", "team2_flag": "🇦🇷",
+      "team1_score": 0, "team2_score": 2, "group": "C", "stage": "Group Stage", "completed": true
+    },
+    
+    {
+      "team1_name": "Denmark", "team1_code": "DEN", "team1_flag": "🇩🇰",
+      "team2_name": "Tunisia", "team2_code": "TUN", "team2_flag": "🇹🇳",
+      "team1_score": 0, "team2_score": 0, "group": "D", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "France", "team1_code": "FRA", "team1_flag": "🇫🇷",
+      "team2_name": "Australia", "team2_code": "AUS", "team2_flag": "🇦🇺",
+      "team1_score": 4, "team2_score": 1, "group": "D", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Tunisia", "team1_code": "TUN", "team1_flag": "🇹🇳",
+      "team2_name": "Australia", "team2_code": "AUS", "team2_flag": "🇦🇺",
+      "team1_score": 0, "team2_score": 1, "group": "D", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "France", "team1_code": "FRA", "team1_flag": "🇫🇷",
+      "team2_name": "Denmark", "team2_code": "DEN", "team2_flag": "🇩🇰",
+      "team1_score": 2, "team2_score": 1, "group": "D", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Australia", "team1_code": "AUS", "team1_flag": "🇦🇺",
+      "team2_name": "Denmark", "team2_code": "DEN", "team2_flag": "🇩🇰",
+      "team1_score": 1, "team2_score": 0, "group": "D", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Tunisia", "team1_code": "TUN", "team1_flag": "🇹🇳",
+      "team2_name": "France", "team2_code": "FRA", "team2_flag": "🇫🇷",
+      "team1_score": 1, "team2_score": 0, "group": "D", "stage": "Group Stage", "completed": true
+    },
+    
+    {
+      "team1_name": "Germany", "team1_code": "GER", "team1_flag": "🇩🇪",
+      "team2_name": "Japan", "team2_code": "JPN", "team2_flag": "🇯🇵",
+      "team1_score": 1, "team2_score": 2, "group": "E", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Spain", "team1_code": "ESP", "team1_flag": "🇪🇸",
+      "team2_name": "Costa Rica", "team2_code": "CRC", "team2_flag": "🇨🇷",
+      "team1_score": 7, "team2_score": 0, "group": "E", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Japan", "team1_code": "JPN", "team1_flag": "🇯🇵",
+      "team2_name": "Costa Rica", "team2_code": "CRC", "team2_flag": "🇨🇷",
+      "team1_score": 0, "team2_score": 1, "group": "E", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Spain", "team1_code": "ESP", "team1_flag": "🇪🇸",
+      "team2_name": "Germany", "team2_code": "GER", "team2_flag": "🇩🇪",
+      "team1_score": 1, "team2_score": 1, "group": "E", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Japan", "team1_code": "JPN", "team1_flag": "🇯🇵",
+      "team2_name": "Spain", "team2_code": "ESP", "team2_flag": "🇪🇸",
+      "team1_score": 2, "team2_score": 1, "group": "E", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Costa Rica", "team1_code": "CRC", "team1_flag": "🇨🇷",
+      "team2_name": "Germany", "team2_code": "GER", "team2_flag": "🇩🇪",
+      "team1_score": 2, "team2_score": 4, "group": "E", "stage": "Group Stage", "completed": true
+    },
+    
+    {
+      "team1_name": "Morocco", "team1_code": "MAR", "team1_flag": "🇲🇦",
+      "team2_name": "Croatia", "team2_code": "CRO", "team2_flag": "🇭🇷",
+      "team1_score": 0, "team2_score": 0, "group": "F", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Belgium", "team1_code": "BEL", "team1_flag": "🇧🇪",
+      "team2_name": "Canada", "team2_code": "CAN", "team2_flag": "🇨🇦",
+      "team1_score": 1, "team2_score": 0, "group": "F", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Belgium", "team1_code": "BEL", "team1_flag": "🇧🇪",
+      "team2_name": "Morocco", "team2_code": "MAR", "team2_flag": "🇲🇦",
+      "team1_score": 0, "team2_score": 2, "group": "F", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Croatia", "team1_code": "CRO", "team1_flag": "🇭🇷",
+      "team2_name": "Canada", "team2_code": "CAN", "team2_flag": "🇨🇦",
+      "team1_score": 4, "team2_score": 1, "group": "F", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Croatia", "team1_code": "CRO", "team1_flag": "🇭🇷",
+      "team2_name": "Belgium", "team2_code": "BEL", "team2_flag": "🇧🇪",
+      "team1_score": 0, "team2_score": 0, "group": "F", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Canada", "team1_code": "CAN", "team1_flag": "🇨🇦",
+      "team2_name": "Morocco", "team2_code": "MAR", "team2_flag": "🇲🇦",
+      "team1_score": 1, "team2_score": 2, "group": "F", "stage": "Group Stage", "completed": true
+    },
+    
+    {
+      "team1_name": "Switzerland", "team1_code": "SUI", "team1_flag": "🇨🇭",
+      "team2_name": "Cameroon", "team2_code": "CMR", "team2_flag": "🇨🇲",
+      "team1_score": 1, "team2_score": 0, "group": "G", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Brazil", "team1_code": "BRA", "team1_flag": "🇧🇷",
+      "team2_name": "Serbia", "team2_code": "SRB", "team2_flag": "🇷🇸",
+      "team1_score": 2, "team2_score": 0, "group": "G", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Cameroon", "team1_code": "CMR", "team1_flag": "🇨🇲",
+      "team2_name": "Serbia", "team2_code": "SRB", "team2_flag": "🇷🇸",
+      "team1_score": 3, "team2_score": 3, "group": "G", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Brazil", "team1_code": "BRA", "team1_flag": "🇧🇷",
+      "team2_name": "Switzerland", "team2_code": "SUI", "team2_flag": "🇨🇭",
+      "team1_score": 1, "team2_score": 0, "group": "G", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Serbia", "team1_code": "SRB", "team1_flag": "🇷🇸",
+      "team2_name": "Switzerland", "team2_code": "SUI", "team2_flag": "🇨🇭",
+      "team1_score": 2, "team2_score": 3, "group": "G", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Cameroon", "team1_code": "CMR", "team1_flag": "🇨🇲",
+      "team2_name": "Brazil", "team2_code": "BRA", "team2_flag": "🇧🇷",
+      "team1_score": 1, "team2_score": 0, "group": "G", "stage": "Group Stage", "completed": true
+    },
+    
+    {
+      "team1_name": "Uruguay", "team1_code": "URU", "team1_flag": "🇺🇾",
+      "team2_name": "South Korea", "team2_code": "KOR", "team2_flag": "🇰🇷",
+      "team1_score": 0, "team2_score": 0, "group": "H", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Portugal", "team1_code": "POR", "team1_flag": "🇵🇹",
+      "team2_name": "Ghana", "team2_code": "GHA", "team2_flag": "🇬🇭",
+      "team1_score": 3, "team2_score": 2, "group": "H", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "South Korea", "team1_code": "KOR", "team1_flag": "🇰🇷",
+      "team2_name": "Ghana", "team2_code": "GHA", "team2_flag": "🇬🇭",
+      "team1_score": 2, "team2_score": 3, "group": "H", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Portugal", "team1_code": "POR", "team1_flag": "🇵🇹",
+      "team2_name": "Uruguay", "team2_code": "URU", "team2_flag": "🇺🇾",
+      "team1_score": 2, "team2_score": 0, "group": "H", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "Ghana", "team1_code": "GHA", "team1_flag": "🇬🇭",
+      "team2_name": "Uruguay", "team2_code": "URU", "team2_flag": "🇺🇾",
+      "team1_score": 0, "team2_score": 2, "group": "H", "stage": "Group Stage", "completed": true
+    },
+    {
+      "team1_name": "South Korea", "team1_code": "KOR", "team1_flag": "🇰🇷",
+      "team2_name": "Portugal", "team2_code": "POR", "team2_flag": "🇵🇹",
+      "team1_score": 2, "team2_score": 1, "group": "H", "stage": "Group Stage", "completed": true
+    }
+  ]
+}
