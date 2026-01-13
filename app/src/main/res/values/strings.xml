@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FIFA World Cup Manager</string>
+    <string name="app_title">FIFA World Cup Point Table Manager</string>
+    
+    <!-- Main Menu -->
+    <string name="menu_team_registration">Team Registration</string>
+    <string name="menu_group_formation">Group Formation</string>
+    <string name="menu_match_scheduling">Match Scheduling</string>
+    <string name="menu_match_results">Match Results</string>
+    <string name="menu_points_table">Points Table</string>
+    <string name="menu_match_history">Match History</string>
+    <string name="menu_knockout_bracket">Knockout Bracket</string>
+    <string name="menu_import_data">Import Data</string>
+    <string name="menu_export_data">Export Data</string>
+    <string name="menu_reset_tournament">Reset Tournament</string>
+    
+    <!-- Team Registration -->
+    <string name="title_team_registration">Team Registration</string>
+    <string name="hint_team_name">Team Name</string>
+    <string name="hint_team_code">Team Code (3 letters)</string>
+    <string name="hint_team_flag">Flag Emoji</string>
+    <string name="hint_select_group">Select Group</string>
+    <string name="btn_register_team">Register Team</string>
+    <string name="btn_update_team">Update Team</string>
+    <string name="btn_delete_team">Delete Team</string>
+    <string name="btn_clear_form">Clear</string>
+    <string name="msg_team_registered">Team registered successfully</string>
+    <string name="msg_team_updated">Team updated successfully</string>
+    <string name="msg_team_deleted">Team deleted successfully</string>
+    <string name="error_team_name_required">Team name is required</string>
+    <string name="error_team_code_required">Team code is required</string>
+    <string name="error_team_code_format">Team code must be 3 letters</string>
+    <string name="error_group_required">Please select a group</string>
+    <string name="error_group_full">Group is full (max 4 teams)</string>
+    <string name="error_duplicate_team">Team already exists</string>
+    
+    <!-- Group Formation -->
+    <string name="title_group_formation">Group Formation</string>
+    <string name="label_group_a">Group A</string>
+    <string name="label_group_b">Group B</string>
+    <string name="label_group_c">Group C</string>
+    <string name="label_group_d">Group D</string>
+    <string name="label_group_e">Group E</string>
+    <string name="label_group_f">Group F</string>
+    <string name="label_group_g">Group G</string>
+    <string name="label_group_h">Group H</string>
+    <string name="btn_generate_matches">Generate Group Matches</string>
+    <string name="msg_matches_generated">Group matches generated successfully</string>
+    <string name="error_incomplete_groups">All groups must have 4 teams</string>
+    
+    <!-- Match Scheduling -->
+    <string name="title_match_scheduling">Match Scheduling</string>
+    <string name="label_select_teams">Select Teams</string>
+    <string name="label_match_date">Match Date</string>
+    <string name="label_match_time">Match Time</string>
+    <string name="label_venue">Venue</string>
+    <string name="btn_schedule_match">Schedule Match</string>
+    <string name="msg_match_scheduled">Match scheduled successfully</string>
+    <string name="error_same_team">Cannot schedule match between same team</string>
+    <string name="error_match_exists">Match already scheduled</string>
+    
+    <!-- Match Results -->
+    <string name="title_match_results">Match Results</string>
+    <string name="label_home_team">Home Team</string>
+    <string name="label_away_team">Away Team</string>
+    <string name="label_score">Score</string>
+    <string name="label_penalties">Penalties (if applicable)</string>
+    <string name="btn_update_result">Update Result</string>
+    <string name="msg_result_updated">Result updated successfully</string>
+    <string name="error_invalid_score">Invalid score</string>
+    
+    <!-- Points Table -->
+    <string name="title_points_table">Points Table</string>
+    <string name="label_position">Pos</string>
+    <string name="label_team">Team</string>
+    <string name="label_played">P</string>
+    <string name="label_won">W</string>
+    <string name="label_drawn">D</string>
+    <string name="label_lost">L</string>
+    <string name="label_goals_for">GF</string>
+    <string name="label_goals_against">GA</string>
+    <string name="label_goal_difference">GD</string>
+    <string name="label_points">Pts</string>
+    <string name="label_qualified">Q</string>
+    <string name="label_filter_group">Filter by Group</string>
+    <string name="label_all_groups">All Groups</string>
+    
+    <!-- Match History -->
+    <string name="title_match_history">Match History</string>
+    <string name="label_filter_stage">Filter by Stage</string>
+    <string name="label_all_stages">All Stages</string>
+    <string name="label_group_stage">Group Stage</string>
+    <string name="label_knockout_stage">Knockout Stage</string>
+    <string name="status_scheduled">Scheduled</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_in_progress">In Progress</string>
+    
+    <!-- Knockout Bracket -->
+    <string name="title_knockout_bracket">Knockout Bracket</string>
+    <string name="label_round_of_16">Round of 16</string>
+    <string name="label_quarter_finals">Quarter Finals</string>
+    <string name="label_semi_finals">Semi Finals</string>
+    <string name="label_third_place">Third Place</string>
+    <string name="label_final">Final</string>
+    <string name="btn_generate_bracket">Generate Knockout Bracket</string>
+    <string name="msg_bracket_generated">Knockout bracket generated successfully</string>
+    <string name="error_group_stage_incomplete">Group stage must be completed first</string>
+    <string name="label_champion">Champion</string>
+    <string name="label_tbd">TBD</string>
+    
+    <!-- Import/Export -->
+    <string name="title_import_data">Import Data</string>
+    <string name="title_export_data">Export Data</string>
+    <string name="btn_import_teams">Import Teams</string>
+    <string name="btn_import_matches">Import Matches</string>
+    <string name="btn_export_teams">Export Teams</string>
+    <string name="btn_export_matches">Export Matches</string>
+    <string name="msg_import_success">Data imported successfully</string>
+    <string name="msg_export_success">Data exported successfully</string>
+    <string name="error_import_failed">Import failed</string>
+    <string name="error_export_failed">Export failed</string>
+    
+    <!-- Common -->
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="dialog_confirm_delete">Are you sure you want to delete?</string>
+    <string name="dialog_confirm_reset">Are you sure you want to reset all tournament data?</string>
+    <string name="label_vs">vs</string>
+    <string name="label_penalties_abbr">PEN</string>
+    <string name="error_generic">An error occurred</string>
+    <string name="msg_no_data">No data available</string>
+    <string name="msg_loading">Loading...</string>
+    
+    <!-- Groups Array -->
+    <string-array name="groups">
+        <item>Group A</item>
+        <item>Group B</item>
+        <item>Group C</item>
+        <item>Group D</item>
+        <item>Group E</item>
+        <item>Group F</item>
+        <item>Group G</item>
+        <item>Group H</item>
+    </string-array>
+    
+    <!-- Stages Array -->
+    <string-array name="stages">
+        <item>All Stages</item>
+        <item>Group Stage</item>
+        <item>Round of 16</item>
+        <item>Quarter Finals</item>
+        <item>Semi Finals</item>
+        <item>Third Place</item>
+        <item>Final</item>
+    </string-array>
+</resources>

@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Soccer Ball Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30
+                          a24,24 0 1,0 0,48
+                          a24,24 0 1,0 0,-48"/>
+    
+    <!-- Soccer Ball Pentagon Pattern -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M54,38
+                          L62,45 L60,54 L48,54 L46,45 Z"/>
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M38,52
+                          L44,46 L46,54 L42,61 L35,56 Z"/>
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M70,52
+                          L64,46 L62,54 L66,61 L73,56 Z"/>
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M44,67
+                          L48,60 L60,60 L64,67 L54,72 Z"/>
+    
+    <!-- Trophy Icon -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M54,80 L54,74
+                          M48,74 L60,74
+                          M48,80 L60,80"/>
+    
+</vector>

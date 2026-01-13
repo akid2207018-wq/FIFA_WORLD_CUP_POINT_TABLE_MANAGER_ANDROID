@@ -1,0 +1,104 @@
+{
+  "knockout_matches": [
+    {
+      "round": "Round of 16", "match_number": 1,
+      "team1_name": "Netherlands", "team1_code": "NED", "team1_flag": "🇳🇱",
+      "team2_name": "USA", "team2_code": "USA", "team2_flag": "🇺🇸",
+      "team1_score": 3, "team2_score": 1, "completed": true
+    },
+    {
+      "round": "Round of 16", "match_number": 2,
+      "team1_name": "Argentina", "team1_code": "ARG", "team1_flag": "🇦🇷",
+      "team2_name": "Australia", "team2_code": "AUS", "team2_flag": "🇦🇺",
+      "team1_score": 2, "team2_score": 1, "completed": true
+    },
+    {
+      "round": "Round of 16", "match_number": 3,
+      "team1_name": "France", "team1_code": "FRA", "team1_flag": "🇫🇷",
+      "team2_name": "Poland", "team2_code": "POL", "team2_flag": "🇵🇱",
+      "team1_score": 3, "team2_score": 1, "completed": true
+    },
+    {
+      "round": "Round of 16", "match_number": 4,
+      "team1_name": "England", "team1_code": "ENG", "team1_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "team2_name": "Senegal", "team2_code": "SEN", "team2_flag": "🇸🇳",
+      "team1_score": 3, "team2_score": 0, "completed": true
+    },
+    {
+      "round": "Round of 16", "match_number": 5,
+      "team1_name": "Japan", "team1_code": "JPN", "team1_flag": "🇯🇵",
+      "team2_name": "Croatia", "team2_code": "CRO", "team2_flag": "🇭🇷",
+      "team1_score": 1, "team2_score": 1, "team1_penalty_score": 1, "team2_penalty_score": 3, "had_penalties": true, "completed": true
+    },
+    {
+      "round": "Round of 16", "match_number": 6,
+      "team1_name": "Brazil", "team1_code": "BRA", "team1_flag": "🇧🇷",
+      "team2_name": "South Korea", "team2_code": "KOR", "team2_flag": "🇰🇷",
+      "team1_score": 4, "team2_score": 1, "completed": true
+    },
+    {
+      "round": "Round of 16", "match_number": 7,
+      "team1_name": "Morocco", "team1_code": "MAR", "team1_flag": "🇲🇦",
+      "team2_name": "Spain", "team2_code": "ESP", "team2_flag": "🇪🇸",
+      "team1_score": 0, "team2_score": 0, "team1_penalty_score": 3, "team2_penalty_score": 0, "had_penalties": true, "completed": true
+    },
+    {
+      "round": "Round of 16", "match_number": 8,
+      "team1_name": "Portugal", "team1_code": "POR", "team1_flag": "🇵🇹",
+      "team2_name": "Switzerland", "team2_code": "SUI", "team2_flag": "🇨🇭",
+      "team1_score": 6, "team2_score": 1, "completed": true
+    },
+    
+    {
+      "round": "Quarter Finals", "match_number": 1,
+      "team1_name": "Croatia", "team1_code": "CRO", "team1_flag": "🇭🇷",
+      "team2_name": "Brazil", "team2_code": "BRA", "team2_flag": "🇧🇷",
+      "team1_score": 1, "team2_score": 1, "team1_penalty_score": 4, "team2_penalty_score": 2, "had_penalties": true, "completed": true
+    },
+    {
+      "round": "Quarter Finals", "match_number": 2,
+      "team1_name": "Netherlands", "team1_code": "NED", "team1_flag": "🇳🇱",
+      "team2_name": "Argentina", "team2_code": "ARG", "team2_flag": "🇦🇷",
+      "team1_score": 2, "team2_score": 2, "team1_penalty_score": 3, "team2_penalty_score": 4, "had_penalties": true, "completed": true
+    },
+    {
+      "round": "Quarter Finals", "match_number": 3,
+      "team1_name": "Morocco", "team1_code": "MAR", "team1_flag": "🇲🇦",
+      "team2_name": "Portugal", "team2_code": "POR", "team2_flag": "🇵🇹",
+      "team1_score": 1, "team2_score": 0, "completed": true
+    },
+    {
+      "round": "Quarter Finals", "match_number": 4,
+      "team1_name": "England", "team1_code": "ENG", "team1_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "team2_name": "France", "team2_code": "FRA", "team2_flag": "🇫🇷",
+      "team1_score": 1, "team2_score": 2, "completed": true
+    },
+    
+    {
+      "round": "Semi Finals", "match_number": 1,
+      "team1_name": "Argentina", "team1_code": "ARG", "team1_flag": "🇦🇷",
+      "team2_name": "Croatia", "team2_code": "CRO", "team2_flag": "🇭🇷",
+      "team1_score": 3, "team2_score": 0, "completed": true
+    },
+    {
+      "round": "Semi Finals", "match_number": 2,
+      "team1_name": "France", "team1_code": "FRA", "team1_flag": "🇫🇷",
+      "team2_name": "Morocco", "team2_code": "MAR", "team2_flag": "🇲🇦",
+      "team1_score": 2, "team2_score": 0, "completed": true
+    },
+    
+    {
+      "round": "Third Place", "match_number": 1,
+      "team1_name": "Croatia", "team1_code": "CRO", "team1_flag": "🇭🇷",
+      "team2_name": "Morocco", "team2_code": "MAR", "team2_flag": "🇲🇦",
+      "team1_score": 2, "team2_score": 1, "completed": true
+    },
+    
+    {
+      "round": "Final", "match_number": 1,
+      "team1_name": "Argentina", "team1_code": "ARG", "team1_flag": "🇦🇷",
+      "team2_name": "France", "team2_code": "FRA", "team2_flag": "🇫🇷",
+      "team1_score": 3, "team2_score": 3, "team1_penalty_score": 4, "team2_penalty_score": 2, "had_penalties": true, "completed": true
+    }
+  ]
+}
